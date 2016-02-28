@@ -1,1 +1,3 @@
-Welcome to the watchface_simple_step wiki!
+## Screenshots
+
+![](wiki/screenshots/mono_step_count.png)
